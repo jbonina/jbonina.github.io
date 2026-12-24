@@ -6,23 +6,17 @@
   <title>My Android Apps Site</title>
   <style>
     .gallery {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      grid-gap: 10px;
-      max-width: 900px;
-      margin: 0 auto;
-    }
-    .gallery img {
-      width: 100%;
-      object-fit: cover;
-      aspect-ratio: 1 / 1;
-      border-radius: 5px;
-    }
-    @media (max-width: 640px) {
-      .gallery {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-    }
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 12px;
+    padding: 12px;
+  }
+  .gallery img {
+    width: 100%;
+    aspect-ratio: 1;          /* keeps images square */
+    object-fit: cover;        /* crops to fill the square */
+    border-radius: 12px;      /* change to 50% for circles */
+  }
   </style>
 </head>
 <body>
